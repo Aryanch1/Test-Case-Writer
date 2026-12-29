@@ -7,3 +7,5 @@ Writes unit and edge test cases from a function description: happy paths, bounda
 Run `/test-case-writer` followed by your function description — or just say "Write test cases for" or "Edge cases for this function".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
